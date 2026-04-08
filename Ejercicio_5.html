@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<head>
+    <title>Ejercicio 5</title>
+</head>
+<body>
+    <h1>Mirar la consola</h1>
+    <script>
+    let nombres =["David","EmiEly","Kevin","Sofia","Daewin"];
+    let nombreBuscar = prompt("Ingresa un nombre: ");
+    let encontrado = false;
+        for (let i = 0; i < nombres.length; i++){
+        if (nombres[i].toLowerCase() === nombreBuscar.toLowerCase()){
+            encontrado = true;
+            break;
+        }
+    }
+    if (encontrado){
+        alert(`El nombre fue encontrado`);
+    } else {
+        alert(`El nombre no fue encontrado`);
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<head>
+    <title>Ejercicio 7</title>
+</head>
+<body>
+    <h1>Mirar la consola</h1>
+    <script>
+        let notas = [9,8,5,7,6,3,10];
+        let suma = 0
+        for ( let i = 0; i < notas.length; i++){
+            suma += notas[i];
+        }
+        let promedio = suma / notas.length;
+        promedio = Math.round(promedio);
+        if (promedio >= 6){
+            alert(`Promedio: ${promedio} - Aprobado`);
+        }else{
+            alert(`Promedio: ${promedio} - Reprobado`);
+        }
+    </script>
+</body>
+</html>

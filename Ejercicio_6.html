@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<head>
+    <title>Ejercicio 6</title>
+</head>
+<body>
+    <h1>Mirar la consola</h1>
+    <script>
+        let colores =["rojo","azul","morado","rojo","azul","rojo"];
+        let colorBuscar = prompt("Escribe un colo:");
+        let contar = 0;
+        
+        if (colorBuscar !== null){
+            colorBuscar = colorBuscar.toLowerCase().trim();
+            for (let i = 0; i < colores.length; i++){
+                if (colores[i].toLowerCase() === colorBuscar){
+                    contar++;
+                }
+            }
+        }
+        alert(`El color aparece ${contar} veces`)
+    </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<head>
+    <title>Ejercicio 10</title>
+</head>
+<body>
+    <h1>Mirar la consola</h1>
+    <script>
+        let estudiantes = [
+            {nombre: "David", nota: 8},
+            {nombre: "Kevin", nota: 7},
+            {nombre: "Jhon", nota: 3},
+        ];
+        for (let estudiante of estudiantes){
+            let nota = Number(estudiante.nota);
+            if (nota >= 6){
+                console.log(`${estudiante.nombre} aprobo`);
+            }else{
+                console.log(`${estudiante.nombre} reprobo`);
+            }
+        }
+    </script>
+</body>
+</html>
